@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>أساسيات لغة بايثون</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family:"Cairo",sans-serif;
+    background:linear-gradient(135deg,#ffd6e8,#f3d9ff);
+    color:#4b0082;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.menu button{
+    background:#e9d5ff;
+    border:none;
+    padding:12px 25px;
+    border-radius:12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.menu button:hover{
+    background:#c4b5fd;
+}
+
+.section{
+    display:none;
+    padding:40px;
+    line-height:2;
+}
+
+.watermark{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:120px;
+    font-weight:900;
+    color:rgba(90,24,154,0.08);
+    pointer-events:none;
+}
+
+.back{
+    margin-top:30px;
+    display:inline-block;
+}
+</style>
+</head>
+
+<body>
+
+<div class="watermark">PYTHON</div>
+
+<header>
+مرحبًا بك في تعلم أساسيات لغة بايثون
+</header>
+
+<div class="menu">
+<button onclick="show('intro')">المقدمة</button>
+<button onclick="show('goals')">الأهداف العامة</button>
+<button onclick="show('specific')">الأهداف الخاصة</button>
+<button onclick="show('variables')">المتغيرات</button>
+<button onclick="show('types')">أنواع البيانات</button>
+<button onclick="show('control')">التحكم في البرنامج</button>
+<button onclick="show('functions')">الدوال</button>
+<button onclick="show('libraries')">المكتبات</button>
+<button onclick="show('video')">الفيديو</button>
+<button onclick="show('quiz')">الاختبار</button>
+</div>
+
+<!-- المقدمة -->
+<div id="intro" class="section">
+<h2>مقدمة عن لغة بايثون</h2>
+<p>لغة بايثون من أسهل لغات البرمجة.</p>
+<p>تتميز بالبساطة وسهولة القراءة.</p>
+<p>تستخدم في التعليم والبرمجة.</p>
+<p>تدخل في الذكاء الاصطناعي.</p>
+<p>تُستخدم في تحليل البيانات.</p>
+<p>مناسبة جدًا للمبتدئين.</p>
+<p>مفتوحة المصدر ومجانية.</p>
+<p>تعمل على كل الأنظمة.</p>
+<p>لها مجتمع دعم قوي.</p>
+<p>مطلوبة في سوق العمل.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- الأهداف العامة -->
+<div id="goals" class="section">
+<h2>الأهداف العامة</h2>
+<p>تنمية التفكير المنطقي.</p>
+<p>تعلم أساسيات البرمجة.</p>
+<p>استخدام الحاسوب بفعالية.</p>
+<p>تشجيع الإبداع.</p>
+<p>حل المشكلات.</p>
+<p>إعداد الطالب للمستقبل.</p>
+<p>تعلم لغة حديثة.</p>
+<p>تنمية المهارات الرقمية.</p>
+<p>التعلم الذاتي.</p>
+<p>الاستعداد لسوق العمل.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- الأهداف الخاصة -->
+<div id="specific" class="section">
+<h2>الأهداف الخاصة</h2>
+<p>التعرف على المتغيرات.</p>
+<p>فهم أنواع البيانات.</p>
+<p>كتابة برامج بسيطة.</p>
+<p>استخدام الشروط.</p>
+<p>استخدام الحلقات.</p>
+<p>إنشاء دوال.</p>
+<p>تنظيم الأكواد.</p>
+<p>تقليل الأخطاء.</p>
+<p>تنفيذ مشاريع صغيرة.</p>
+<p>تطبيق عملي.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- المتغيرات -->
+<div id="variables" class="section">
+<h2>المتغيرات</h2>
+<p>المتغير هو مكان لتخزين قيمة.</p>
+<p>له اسم وقيمة.</p>
+<p>يمكن تغيير قيمته.</p>
+<p>يسهل كتابة البرامج.</p>
+<p>يستخدم في العمليات.</p>
+<p>يساعد على التنظيم.</p>
+<p>له أنواع مختلفة.</p>
+<p>أساس البرمجة.</p>
+<p>يستخدم بكثرة.</p>
+<p>ضروري للفهم.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- أنواع البيانات -->
+<div id="types" class="section">
+<h2>أنواع البيانات</h2>
+<p>int للأعداد الصحيحة.</p>
+<p>float للأعداد العشرية.</p>
+<p>str للنصوص.</p>
+<p>list للقوائم.</p>
+<p>dict للقواميس.</p>
+<p>bool للقيم المنطقية.</p>
+<p>تنظيم البيانات.</p>
+<p>سهولة التعامل.</p>
+<p>تحديد العمليات.</p>
+<p>أساس البرمجة.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- التحكم -->
+<div id="control" class="section">
+<h2>التحكم في سير البرنامج</h2>
+<p>if للشروط.</p>
+<p>for للتكرار.</p>
+<p>while للتكرار.</p>
+<p>تنظيم التنفيذ.</p>
+<p>اتخاذ قرارات.</p>
+<p>تقليل الأخطاء.</p>
+<p>تحكم كامل.</p>
+<p>كود ذكي.</p>
+<p>برمجة مرنة.</p>
+<p>أساس الخوارزميات.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- الدوال -->
+<div id="functions" class="section">
+<h2>الدوال</h2>
+<p>الدالة مجموعة أوامر.</p>
+<p>تُستخدم أكثر من مرة.</p>
+<p>تنظم الكود.</p>
+<p>تقلل التكرار.</p>
+<p>توفر الوقت.</p>
+<p>لها اسم.</p>
+<p>لها مدخلات.</p>
+<p>لها مخرجات.</p>
+<p>مهمة جدًا.</p>
+<p>أساسية.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- المكتبات -->
+<div id="libraries" class="section">
+<h2>المكتبات</h2>
+<p>NumPy.</p>
+<p>Pandas.</p>
+<p>Matplotlib.</p>
+<p>Requests.</p>
+<p>جاهزة للاستخدام.</p>
+<p>تسهل العمل.</p>
+<p>قوية.</p>
+<p>سريعة.</p>
+<p>احترافية.</p>
+<p>مهمة.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- الفيديو -->
+<div id="video" class="section">
+<h2>فيديو تعليمي</h2>
+<video controls width="100%">
+<source src="python_intro.mp4" type="video/mp4">
+</video>
+<p>تأكدي أن الفيديو بنفس الاسم.</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<!-- الاختبار -->
+<div id="quiz" class="section">
+<h2>الاختبار</h2>
+<p>1- ما هي لغة بايثون؟</p>
+<p>2- هل هي سهلة التعلم؟</p>
+<p>3- هل تستخدم في الذكاء الاصطناعي؟</p>
+<p>4- هل هي مجانية؟</p>
+<p>5- هل مطلوبة في سوق العمل؟</p>
+<button class="back" onclick="back()">⬅ رجوع</button>
+</div>
+
+<script>
+function show(id){
+    document.querySelectorAll('.section').forEach(s=>s.style.display='none');
+    document.getElementById(id).style.display='block';
+}
+function back(){
+    document.querySelectorAll('.section').forEach(s=>s.style.display='none');
+}
+</script>
+
+</body>
+</html>
